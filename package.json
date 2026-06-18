@@ -1,0 +1,28 @@
+{
+  "name": "@kadabrait/kadabra-core",
+  "version": "1.0.0",
+  "description": "Políticas organizacionales transversales para agentes Claude Code. Incluye OWASP Top 10, WCAG 2.1 AA y estándares de logging.",
+  "license": "MIT",
+  "author": {
+    "name": "Yeison A. Suarez",
+    "email": "yasuarezclavijo@gmail.com"
+  },
+  "keywords": [
+    "claude-code",
+    "ai-agents",
+    "owasp",
+    "wcag",
+    "security-policies",
+    "accessibility-policies",
+    "multiagent",
+    "kadabra"
+  ],
+  "scripts": {
+    "postinstall": "node installers/npm/postinstall.js"
+  },
+  "files": [
+    "policies/",
+    "templates/",
+    "installers/npm/"
+  ]
+}
